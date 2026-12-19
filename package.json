@@ -1,0 +1,16 @@
+{
+  "name": "float_format_lab",
+  "version": "1.0.0",
+  "description": "Correctly rounded float to string and string to float in zero dependency JS: Ryu, Dragon4, exact toFixed/toPrecision/toExponential, Clinger, Eisel Lemire and exact BigInt fallback.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": { "floatlab": "bin/floatlab.js" },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "bench": "node bench/bench.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["ryu", "dragon4", "eisel lemire", "dtoa", "strtod", "ieee754", "floating-point"],
+  "license": "MIT"
+}
